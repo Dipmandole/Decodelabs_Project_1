@@ -1,0 +1,14 @@
+Order_ID,Customer_Name,City,Order_Date,Product,Quantity,Unit_Price,Age,Status
+ORD001,Riya Sharma,Mumbai,2024-01-15,Laptop,2,46000.0,25,Delivered
+ORD002,Amit Kumar,Bengaluru,2024-02-15,Phone,1,15999.5,29,Processing
+ORD003,Priya Patel,Mumbai,2024-03-20,Tablet,3,28999.0,32,Delivered
+ORD004,Rohan Mehta,Bengaluru,2024-03-05,Laptop,2,45999.0,28,Delivered
+ORD005,Sneha Iyer,Bengaluru,2024-04-10,Laptop,2,15999.0,22,Shipped
+ORD006,Vikram Singh,Bengaluru,2024-05-22,Phone,1,15999.0,35,Processing
+ORD007,Ananya Das,Puducherry,2024-06-22,Tablet,4,28999.0,29,Delivered
+ORD010,Kabir Nair,Pune,2024-08-14,Headphones,3,4000.0,41,Delivered
+ORD011,Divya Rao,Mumbai,2024-09-14,Phone,2,15999.0,27,Shipped
+ORD012,Arjun Reddy,Bengaluru,2024-10-30,Laptop,1,28999.0,29,Delivered
+ORD013,Meera Joshi,Pune,2024-11-30,Tablet,2,28999.0,33,Delivered
+ORD014,Sanjay Gupta,Puducherry,2024-12-01,Laptop,1,45999.0,38,Processing
+ORD015,Pooja Tiwari,Mumbai,2024-12-25,Headphones,3,3999.0,24,Delivered
